@@ -2016,8 +2016,8 @@ app.post("/signup", async (req, res) => {
 
         const user = userResult.rows[0];
 
-        // Send welcome email
-        await emailService.sendWelcomeEmail(email, name);
+        // Temporarily disabled so SMTP availability cannot block signup.
+        // await emailService.sendWelcomeEmail(email, name);
 
         if (finalAccountType === 'business') {
             // Create business profile
